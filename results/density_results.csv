@@ -1,0 +1,11 @@
+nodes,edges,avg_degree,algorithm,time_ms,farthest_distance
+1000,2000,2.0,Dijkstra (array),23.826,826
+1000,2000,2.0,Dijkstra (heap),0.465,826
+1000,10000,10.0,Dijkstra (array),24.473,163
+1000,10000,10.0,Dijkstra (heap),1.239,163
+1000,50000,50.0,Dijkstra (array),25.258,37
+1000,50000,50.0,Dijkstra (heap),4.306,37
+1000,200000,200.0,Dijkstra (array),33.103,11
+1000,200000,200.0,Dijkstra (heap),13.194,11
+1000,499500,499.5,Dijkstra (array),54.716,6
+1000,499500,499.5,Dijkstra (heap),33.491,6
